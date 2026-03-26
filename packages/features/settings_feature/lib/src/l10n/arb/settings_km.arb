@@ -1,0 +1,23 @@
+{
+  "settingsTitle": "ការកំណត់",
+  "settingsPreferencesSectionTitle": "ចំណង់ចំណូលចិត្ត",
+  "settingsAboutSectionTitle": "អំពីកម្មវិធី",
+  "settingsLegalSectionTitle": "ច្បាប់",
+  "themeModeLabel": "របៀបស្បែក",
+  "themeModeSystem": "តាមប្រព័ន្ធ",
+  "themeModeLight": "ភ្លឺ",
+  "themeModeDark": "ងងឹត",
+  "languageLabel": "ភាសាកម្មវិធី",
+  "languageSystemDefault": "លំនាំដើមតាមប្រព័ន្ធ",
+  "languageEnglish": "អង់គ្លេស",
+  "languageKhmer": "ខ្មែរ",
+  "versionLabel": "កំណែកម្មវិធី",
+  "termsAndConditionsLabel": "លក្ខខណ្ឌ និងកិច្ចព្រមព្រៀង",
+  "privacyPolicyLabel": "គោលការណ៍ឯកជនភាព",
+  "legalScreenLoadingLabel": "កំពុងផ្ទុកឯកសារ...",
+  "unavailableValueLabel": "មិនមាន",
+  "languageDialogTitle": "ជ្រើសរើសភាសាកម្មវិធី",
+  "couldNotLoadSettingsMessage": "មិនអាចផ្ទុកការកំណត់ដែលបានរក្សាទុកបានទេ។ កំពុងប្រើលំនាំដើម។",
+  "couldNotSaveThemeModeMessage": "មិនអាចរក្សាទុករបៀបស្បែកបានទេ។",
+  "couldNotSaveLanguageMessage": "មិនអាចរក្សាទុកភាសាកម្មវិធីបានទេ។"
+}

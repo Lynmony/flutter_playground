@@ -1,0 +1,18 @@
+{
+  "appTitle": "App Template",
+  "@appTitle": {
+    "description": "Application title."
+  },
+  "homeTabLabel": "Home",
+  "@homeTabLabel": {
+    "description": "Bottom navigation label for the home tab."
+  },
+  "exploreTabLabel": "Explore",
+  "@exploreTabLabel": {
+    "description": "Bottom navigation label for the explore tab."
+  },
+  "settingsTabLabel": "Settings",
+  "@settingsTabLabel": {
+    "description": "Bottom navigation label for the settings tab."
+  }
+}

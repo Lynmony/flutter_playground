@@ -1,0 +1,14 @@
+[
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "Dio setup for modular Flutter apps",
+    "body": "A small remote data source can stay readable when parsing is kept near the DTO."
+  },
+  {
+    "userId": 1,
+    "id": 2,
+    "title": "Repository boundaries matter",
+    "body": "Map transport failures once and expose feature-friendly exceptions above the repository."
+  }
+]

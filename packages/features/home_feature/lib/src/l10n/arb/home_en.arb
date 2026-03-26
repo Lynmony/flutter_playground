@@ -1,0 +1,47 @@
+{
+  "homeTitle": "Home",
+  "@homeTitle": {
+    "description": "Title for the home screen."
+  },
+  "homeOverviewTabLabel": "Overview",
+  "@homeOverviewTabLabel": {
+    "description": "Secondary tab label for the overview tab."
+  },
+  "homeExamplesTabLabel": "Examples",
+  "@homeExamplesTabLabel": {
+    "description": "Secondary tab label for the examples tab."
+  },
+  "homeOverviewDescription": "This is the overview tab inside the Home feature.",
+  "@homeOverviewDescription": {
+    "description": "Supporting body text on the home overview tab."
+  },
+  "openSampleDetailsButtonLabel": "Open sample details",
+  "@openSampleDetailsButtonLabel": {
+    "description": "Label for the button that opens the sample details screen."
+  },
+  "homeExamplesDescription": "Use this tab for local feature subsections, not for app-level navigation.",
+  "@homeExamplesDescription": {
+    "description": "Supporting copy shown on the home examples tab."
+  },
+  "sampleDetailsTitle": "Sample details",
+  "@sampleDetailsTitle": {
+    "description": "Title for the sample details screen."
+  },
+  "sampleDetailsDescription": "Replace this screen with a real feature later.",
+  "@sampleDetailsDescription": {
+    "description": "Body text for the sample details screen."
+  },
+  "sampleUserName": "Flutter user",
+  "@sampleUserName": {
+    "description": "Placeholder sample user name used to demonstrate l10n placeholders."
+  },
+  "signedInUserGreeting": "Hi, {username}!",
+  "@signedInUserGreeting": {
+    "description": "Greeting shown for a signed-in user.",
+    "placeholders": {
+      "username": {
+        "type": "String"
+      }
+    }
+  }
+}

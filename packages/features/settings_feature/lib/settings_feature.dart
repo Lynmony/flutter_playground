@@ -1,0 +1,12 @@
+export 'src/application/settings_cubit.dart';
+export 'src/application/settings_failure.dart';
+export 'src/application/settings_state.dart';
+export 'src/data/settings_app_info_repository.dart';
+export 'src/data/settings_legal_documents.dart';
+export 'src/data/settings_repository.dart';
+export 'src/data/shared_prefs_settings_repository.dart';
+export 'src/l10n/settings_l10n.dart';
+export 'src/presentation/settings_legal_document_screen.dart';
+export 'src/presentation/settings_screen.dart';
+export 'src/routing/settings_branch.dart';
+export 'src/routing/settings_routes.dart';

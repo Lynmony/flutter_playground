@@ -1,0 +1,10 @@
+{
+  "exploreTitle": "រុករក",
+  "remoteHighlightsTitle": "ចំណុចសំខាន់ពីចម្ងាយ",
+  "exploreDescription": "ផ្ទាំងនេះគឺជាគំរូយោងសម្រាប់លំហូរការងារ Dio networking។",
+  "retryButtonLabel": "ព្យាយាមម្តងទៀត",
+  "noHighlightsAvailableMessage": "មិនទាន់មានចំណុចសំខាន់ណាមួយនៅឡើយទេ។",
+  "couldNotLoadHighlightsMessage": "មិនអាចផ្ទុកចំណុចសំខាន់សម្រាប់រុករកបានទេ។",
+  "couldNotUploadSuggestionMessage": "មិនអាចផ្ទុកសំណើណែនាំឡើងបានទេ។",
+  "requestCancelledMessage": "សំណើត្រូវបានបោះបង់។"
+}

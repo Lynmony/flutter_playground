@@ -1,0 +1,34 @@
+{
+  "exploreTitle": "Explore",
+  "@exploreTitle": {
+    "description": "Title for the explore screen."
+  },
+  "remoteHighlightsTitle": "Remote Highlights",
+  "@remoteHighlightsTitle": {
+    "description": "Headline for the explore content section."
+  },
+  "exploreDescription": "This tab is the reference implementation for the Dio networking flow.",
+  "@exploreDescription": {
+    "description": "Body copy that describes the explore feature."
+  },
+  "retryButtonLabel": "Retry",
+  "@retryButtonLabel": {
+    "description": "Retry button label shown for recoverable errors."
+  },
+  "noHighlightsAvailableMessage": "No highlights are available yet.",
+  "@noHighlightsAvailableMessage": {
+    "description": "Message displayed when no explore highlights exist."
+  },
+  "couldNotLoadHighlightsMessage": "Could not load explore highlights.",
+  "@couldNotLoadHighlightsMessage": {
+    "description": "Fallback error message for failing to load highlights."
+  },
+  "couldNotUploadSuggestionMessage": "Could not upload the suggestion.",
+  "@couldNotUploadSuggestionMessage": {
+    "description": "Fallback error message for failing to upload a suggestion."
+  },
+  "requestCancelledMessage": "The request was cancelled.",
+  "@requestCancelledMessage": {
+    "description": "Fallback error message for cancelled network requests."
+  }
+}

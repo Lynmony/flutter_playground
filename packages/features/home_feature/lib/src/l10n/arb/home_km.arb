@@ -1,0 +1,12 @@
+{
+  "homeTitle": "ទំព័រដើម",
+  "homeOverviewTabLabel": "ទិដ្ឋភាពទូទៅ",
+  "homeExamplesTabLabel": "ឧទាហរណ៍",
+  "homeOverviewDescription": "នេះគឺជាផ្ទាំងទិដ្ឋភាពទូទៅនៅក្នុងមុខងារ Home។",
+  "openSampleDetailsButtonLabel": "បើកព័ត៌មានលម្អិតគំរូ",
+  "homeExamplesDescription": "ប្រើផ្ទាំងនេះសម្រាប់ផ្នែករងក្នុងមុខងារ មិនមែនសម្រាប់ការរុករកកម្រិតកម្មវិធីទេ។",
+  "sampleDetailsTitle": "ព័ត៌មានលម្អិតគំរូ",
+  "sampleDetailsDescription": "អេក្រង់នេះអាចជំនួសដោយមុខងារពិតនៅពេលក្រោយ។",
+  "sampleUserName": "អ្នកប្រើ Flutter",
+  "signedInUserGreeting": "សួស្តី {username}!"
+}

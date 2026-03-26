@@ -1,0 +1,86 @@
+{
+  "settingsTitle": "Settings",
+  "@settingsTitle": {
+    "description": "Title for the settings screen."
+  },
+  "settingsPreferencesSectionTitle": "Preferences",
+  "@settingsPreferencesSectionTitle": {
+    "description": "Section title for user preferences."
+  },
+  "settingsAboutSectionTitle": "About",
+  "@settingsAboutSectionTitle": {
+    "description": "Section title for app metadata."
+  },
+  "settingsLegalSectionTitle": "Legal",
+  "@settingsLegalSectionTitle": {
+    "description": "Section title for legal documents."
+  },
+  "themeModeLabel": "Theme mode",
+  "@themeModeLabel": {
+    "description": "Label for selecting the app theme."
+  },
+  "themeModeSystem": "System",
+  "@themeModeSystem": {
+    "description": "System theme option label."
+  },
+  "themeModeLight": "Light",
+  "@themeModeLight": {
+    "description": "Light theme option label."
+  },
+  "themeModeDark": "Dark",
+  "@themeModeDark": {
+    "description": "Dark theme option label."
+  },
+  "languageLabel": "App language",
+  "@languageLabel": {
+    "description": "Label for selecting the app language."
+  },
+  "languageSystemDefault": "System default",
+  "@languageSystemDefault": {
+    "description": "Label for the system language option."
+  },
+  "languageEnglish": "English",
+  "@languageEnglish": {
+    "description": "Label for the English language option."
+  },
+  "languageKhmer": "Khmer",
+  "@languageKhmer": {
+    "description": "Label for the Khmer language option."
+  },
+  "versionLabel": "App version",
+  "@versionLabel": {
+    "description": "Label for the app version row."
+  },
+  "termsAndConditionsLabel": "Terms and Conditions",
+  "@termsAndConditionsLabel": {
+    "description": "Label for the terms and conditions document."
+  },
+  "privacyPolicyLabel": "Privacy Policy",
+  "@privacyPolicyLabel": {
+    "description": "Label for the privacy policy document."
+  },
+  "legalScreenLoadingLabel": "Loading document...",
+  "@legalScreenLoadingLabel": {
+    "description": "Loading label shown while a legal document webview is loading."
+  },
+  "unavailableValueLabel": "Unavailable",
+  "@unavailableValueLabel": {
+    "description": "Fallback value when app metadata is unavailable."
+  },
+  "languageDialogTitle": "Choose app language",
+  "@languageDialogTitle": {
+    "description": "Title for the language selection dialog."
+  },
+  "couldNotLoadSettingsMessage": "Could not load saved settings. Using defaults.",
+  "@couldNotLoadSettingsMessage": {
+    "description": "Banner text shown when loading persisted settings fails."
+  },
+  "couldNotSaveThemeModeMessage": "Could not save theme mode.",
+  "@couldNotSaveThemeModeMessage": {
+    "description": "Snackbar shown when saving theme mode fails."
+  },
+  "couldNotSaveLanguageMessage": "Could not save app language.",
+  "@couldNotSaveLanguageMessage": {
+    "description": "Snackbar shown when saving language fails."
+  }
+}

@@ -1,0 +1,41 @@
+name: app_template
+description: Company-ready Flutter app template
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.8
+  go_router: ^17.1.0
+  get_it: ^9.2.1
+  intl: any
+  networking:
+    path: packages/networking
+  package_info_plus: ^9.0.0
+  shared_preferences: ^2.5.4
+  component_library:
+    path: packages/component_library
+  home_feature:
+    path: packages/features/home_feature
+  explore_feature:
+    path: packages/features/explore_feature
+  settings_feature:
+    path: packages/features/settings_feature
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  bloc_test: ^10.0.0
+  mocktail: ^1.0.4
+
+flutter:
+  generate: true
+  uses-material-design: true
